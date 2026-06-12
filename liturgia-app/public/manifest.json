@@ -1,0 +1,19 @@
+{
+  "name": "Liturgia Católica da Santa Missa",
+  "short_name": "Liturgia",
+  "description": "Folheto litúrgico digital — leituras da missa de cada dia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#4F1720",
+  "lang": "pt-BR",
+  "orientation": "portrait",
+  "categories": ["religion", "lifestyle", "education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [
+    { "src": "/screenshot-home.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow" }
+  ]
+}
